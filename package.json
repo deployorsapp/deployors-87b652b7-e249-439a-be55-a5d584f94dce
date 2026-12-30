@@ -1,0 +1,9 @@
+{
+  "name": "deployors-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "لمسة | متجر مختارات راقية",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}

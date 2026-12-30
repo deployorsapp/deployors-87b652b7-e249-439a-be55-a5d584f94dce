@@ -1,0 +1,30 @@
+{
+  "name": "لمسة | متجر مختارات راقية",
+  "entry": "index.html",
+  "format": "static-modular",
+  "files": [
+    "index.html",
+    "styles/tokens.css",
+    "styles/base.css",
+    "styles/style-3.css",
+    "styles/enhancements.css",
+    "scripts/store-data.js",
+    "scripts/render.js",
+    "scripts/cart.js",
+    "scripts/filters-details.js",
+    "scripts/checkout.js",
+    "scripts/forms.js",
+    "scripts/app.js",
+    "styles/deployors-media.css",
+    "scripts/deployors-media.js",
+    "404.html",
+    "robots.txt",
+    "site.webmanifest",
+    "package.json",
+    "vercel.json",
+    "netlify.toml",
+    ".gitignore",
+    "README.md",
+    "deployors.json"
+  ]
+}

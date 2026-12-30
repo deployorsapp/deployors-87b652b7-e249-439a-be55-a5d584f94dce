@@ -1,0 +1,14 @@
+
+:root{
+  --bg:#FAF7F1;--surface:#F2EDE3;--text:#1E1B16;--muted:#6F675A;--line:rgba(30,27,22,.12);
+  --accent:#A37527;--accent-ink:#fff;--accent-2:#73501A;--radius:18px;
+  --space:clamp(1rem,2.5vw,1.5rem);--section:clamp(3.5rem,8vw,6.5rem);
+  --shadow:0 1px 2px rgba(30,27,22,.05),0 18px 45px -18px rgba(30,27,22,.22);
+  --font:"Tajawal","Segoe UI","Noto Sans Arabic",Tahoma,system-ui,sans-serif;
+  --font-heading:"El Messiri","Tajawal","Segoe UI",system-ui,sans-serif;
+}
+html[data-theme="dark"]{
+  --bg:#13100D;--surface:#1D1915;--text:#F3EDE0;--muted:#B5A98F;
+  --line:rgba(243,237,224,.12);--accent:#D3AC5F;--accent-ink:#1E1B16;--accent-2:#9B792F;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 18px 45px -18px rgba(0,0,0,.55);
+}

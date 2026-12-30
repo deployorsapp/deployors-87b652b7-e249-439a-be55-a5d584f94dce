@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-font="tajawal" data-font-heading="el-messiri">
+<head>
+<link rel="stylesheet" href="styles/deployors-media.css"><script src="scripts/deployors-media.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لمسة | متجر مختارات راقية</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23A37527'/%3E%3Cpath d='M13 33c0-7 6-12 11-12s11 5 11 12v2H13v-2Z' fill='%23FAF7F1'/%3E%3Cpath d='M20 20c2-5 6-8 10-8' stroke='%23FAF7F1' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/style-3.css">
+<link rel="stylesheet" href="styles/enhancements.css">
+</head>
+<body>
+<header class="site sf-head">
+  <div class="container">
+    <a class="sf-logo" href="#top" aria-label="لمسة، الصفحة الرئيسية">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--accent)"/><path d="M13 33c0-7 6-12 11-12s11 5 11 12v2H13v-2Z" fill="var(--accent-ink)"/><path d="M20 20c2-5 6-8 10-8" stroke="var(--accent-ink)" stroke-width="3" stroke-linecap="round" fill="none"/></svg>
+      <span>لمسة</span>
+    </a>
+    <nav class="sf-nav" aria-label="التنقل الرئيسي">
+      <a href="#cats">الأقسام</a>
+      <a href="#products">المنتجات</a>
+      <a href="#story">المميز</a>
+      <a href="#faq">الأسئلة</a>
+    </nav>
+    <label class="sf-search">
+      <i data-icon="search" aria-hidden="true"></i>
+      <input type="search" data-shop-search placeholder="ابحث عن منتج" aria-label="ابحث عن منتج">
+    </label>
+    <button type="button" class="sf-cartbtn" data-theme-toggle aria-label="تبديل الوضع الداكن والفاتح">
+      <i data-icon="moon" aria-hidden="true"></i>
+    </button>
+    <button type="button" class="sf-cartbtn" data-cart-open aria-label="سلة التسوق">
+      <i data-icon="shopping-bag" aria-hidden="true"></i>
+      <b data-cart-count>0</b>
+    </button>
+  </div>
+</header>
+
+<section class="sf-hero" id="top">
+  <div class="container">
+    <div class="sf-copy">
+      <p class="sf-badge"><i></i>وصل حديثًا إلى المتجر</p>
+      <h1>مختارات راقية <em>لمسة تعبّر عنك</em></h1>
+      <p class="lead">عطور فاخرة، عناية مختارة، إكسسوارات أنيقة، وأزياء بلمسة عصرية تصل حتى بابك.</p>
+      <div class="sf-actions">
+        <a class="btn btn-primary" href="#products">تسوّق الآن</a>
+        <a class="btn btn-ghost" href="#cats">تصفّح الأقسام</a>
+      </div>
+      <ul class="sf-trust">
+        <li><i data-icon="check" aria-hidden="true"></i>منتجات مختارة بعناية</li>
+        <li><i data-icon="check" aria-hidden="true"></i>طلب سهل وواضح</li>
+        <li><i data-icon="check" aria-hidden="true"></i>تفاصيل يحددها المتجر</li>
+      </ul>
+    </div>
+    <div class="sf-stage" role="img" aria-label="أبرز منتجات المتجر">
+      <span class="sf-ring"></span>
+      <span class="sf-ring"></span>
+      <div class="sf-main">
+        <div class="sf-art"><img data-photo="perfume-gold" alt="عطر نسمة الصباح"><span class="sf-tag">جديد</span></div>
+        <footer>
+          <div><small>عطور</small><b>عطر نسمة الصباح</b></div>
+          <strong class="sf-price">349<small>ر.س</small></strong>
+        </footer>
+      </div>
+      <div class="sf-mini">
+        <div class="sf-art"><img data-photo="watch-luxury" alt="ساعة هارموني كلاسيك"></div>
+        <div><b>ساعة هارموني كلاسيك</b><span>749 ر.س</span></div>
+      </div>
+      <div class="sf-toast"><i><i data-icon="check" style="font-size:14px" aria-hidden="true"></i></i>أُضيف إلى السلة</div>
+      <div class="sf-opts"><small>اختر المقاس</small><div><span>S</span><span class="on">M</span><span>L</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="sf-marquee" aria-hidden="true"><div data-marquee></div></div>
+
+<section id="cats">
+  <div class="container">
+    <div class="sf-headrow">
+      <div><p class="eyebrow">الأقسام</p><h2>تسوّق حسب القسم</h2></div>
+      <a class="sf-link" href="#products">كل المنتجات ←</a>
+    </div>
+    <div class="sf-cats">
+      <button type="button" class="sf-cat big" data-category="عطور">
+        <div class="sf-art"><img data-photo="perfume-oud" alt="قسم العطور"></div>
+        <span><b>عطور</b><small>نفحات فاخرة تدوم طويلًا</small></span>
+      </button>
+      <button type="button" class="sf-cat" data-category="عناية">
+        <div class="sf-art"><img data-photo="skincare-set" alt="قسم العناية"></div>
+        <span><b>عناية</b><small>روتين يومي لبشرتك</small></span>
+      </button>
+      <button type="button" class="sf-cat" data-category="إكسسوارات">
+        <div class="sf-art"><img data-photo="jewelry-gold" alt="قسم الإكسسوارات"></div>
+        <span><b>إكسسوارات</b><small>تفاصيل تكمل أناقتك</small></span>
+      </button>
+      <button type="button" class="sf-cat wide dark" data-category="أزياء">
+        <span><b>أزياء</b><small>قصّات عصرية تناسب ذوقك</small></span>
+        <div class="sf-art"><img data-photo="abaya-colored" alt="قسم الأزياء"></div>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="products" class="sf-band">
+  <div class="container">
+    <div class="sf-headrow">
+      <div><p class="eyebrow">المنتجات</p><h2>اختيارات المتجر</h2></div>
+      <label class="sf-sort">الترتيب
+        <select data-sort>
+          <option value="featured">المختارة أولًا</option>
+          <option value="low">السعر: الأقل</option>
+          <option value="high">السعر: الأعلى</option>
+        </select>
+      </label>
+    </div>
+    <div class="sf-filters" role="group" aria-label="تصفية حسب الفئة" data-filters></div>
+    <div class="sf-grid" data-product-grid></div>
+    <p class="sf-results" data-results aria-live="polite"></p>
+    <div class="sf-empty" data-empty hidden>
+      <b>لا توجد نتائج</b>
+      <span>جرّب كلمة أخرى أو امسح التصفية</span>
+      <button type="button" class="btn btn-ghost" data-clear-filters>مسح التصفية</button>
+    </div>
+  </div>
+</section>
+
+<section id="story" class="sf-dark">
+  <div class="container">
+    <div class="sf-dark-copy">
+      <p class="eyebrow">تحت الضوء</p>
+      <h2>عطر العود الملكي بلمسة تليق بحضورك</h2>
+      <p>مزيج دافئ من العود والعنبر صُمم ليكون خيارك المميز في المناسبات والأيام الاستثنائية.</p>
+      <dl>
+        <div><dt>الخامة</dt><dd>عود وعنبر</dd></div>
+        <div><dt>الحجم</dt><dd>100 مل</dd></div>
+        <div><dt>الاستخدام</dt><dd>مناسبات</dd></div>
+      </dl>
+      <div class="sf-actions">
+        <button type="button" class="btn btn-primary" data-add="2">أضف للسلة — 469 ر.س</button>
+        <button type="button" class="btn btn-ghost" data-details="2">التفاصيل</button>
+      </div>
+    </div>
+    <div class="sf-dark-art">
+      <span class="sf-ring"></span>
+      <div class="sf-art"><img data-photo="perfume-oud" alt="عطر العود الملكي"></div>
+      <div class="sf-note"><small>ملاحظة المنتج</small><b>خيار راقٍ للإهداء</b></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="sf-headrow">
+      <div><p class="eyebrow">تجربة التسوق</p><h2>كل شيء واضح من أول ضغطة</h2></div>
+    </div>
+    <div class="sf-bento">
+      <article class="c4">
+        <div><h3>سلة تحفظ اختيارك</h3><p>أضف وعدّل الكمية وراجع طلبك قبل الإرسال.</p></div>
+        <div class="sf-ui">
+          <div class="row"><i><img data-photo="perfume-gold" alt="" style="width:40px;height:40px;border-radius:10px;object-fit:cover"></i><span><b>عطر نسمة الصباح</b><small>الكمية ٢</small></span><strong>698</strong></div>
+          <div class="row"><i><img data-photo="skincare-serum" alt="" style="width:40px;height:40px;border-radius:10px;object-fit:cover"></i><span><b>سيروم الترطيب</b><small>الكمية ١</small></span><strong>159</strong></div>
+          <div class="total"><span>الإجمالي</span><strong>857 ر.س</strong></div>
+        </div>
+      </article>
+      <article class="c2 tint">
+        <h3>بحث وتصفية فورية</h3><p>اعثر على ما تريد باسم المنتج أو فئته.</p>
+        <div class="sf-ui pills"><span class="on">الكل</span><span>عطور</span><span>عناية</span><span>أزياء</span></div>
+      </article>
+      <article class="c2">
+        <h3>المفضلة</h3><p>احفظ ما أعجبك وارجع له لاحقًا.</p>
+        <div class="sf-ui favs">
+          <i class="on"><i data-icon="heart" aria-hidden="true"></i></i>
+          <i><i data-icon="heart" aria-hidden="true"></i></i>
+          <i class="on"><i data-icon="heart" aria-hidden="true"></i></i>
+        </div>
+      </article>
+      <article class="c2 dark">
+        <h3>تفاصيل كل منتج</h3><p>وصف ومواصفات وخيارات قبل الإضافة.</p>
+        <div class="sf-ui pills"><span>50 مل</span><span class="on">100 مل</span><span>30 مل</span></div>
+      </article>
+      <article class="c2 accent">
+        <h3>طلب بخطوات بسيطة</h3><p>بياناتك ثم مراجعة ثم تأكيد.</p>
+        <div class="sf-ui bar"><i class="on"></i><i class="on"></i><i></i></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sf-band">
+  <div class="container">
+    <div class="sf-headrow">
+      <div><p class="eyebrow">كيف تطلب</p><h2>من الاختيار إلى التأكيد</h2></div>
+    </div>
+    <ol class="sf-steps">
+      <li>
+        <span class="sf-step-icon" data-icon-style="orbit" data-icon-size="sm"><i data-icon="shopping-bag" aria-hidden="true"></i></span>
+        <b>01</b><h3>اختر منتجك</h3><p>تصفّح الأقسام أو ابحث بالاسم.</p>
+      </li>
+      <li>
+        <span class="sf-step-icon" data-icon-style="orbit" data-icon-size="sm"><i data-icon="shopping-cart" aria-hidden="true"></i></span>
+        <b>02</b><h3>أضفه للسلة</h3><p>حدّد الخيارات والكمية.</p>
+      </li>
+      <li>
+        <span class="sf-step-icon" data-icon-style="orbit" data-icon-size="sm"><i data-icon="clipboard-list" aria-hidden="true"></i></span>
+        <b>03</b><h3>أدخل بياناتك</h3><p>الاسم ورقم التواصل والعنوان.</p>
+      </li>
+      <li>
+        <span class="sf-step-icon" data-icon-style="orbit" data-icon-size="sm"><i data-icon="check" aria-hidden="true"></i></span>
+        <b>04</b><h3>أكّد الطلب</h3><p>يصل طلبك لصاحب المتجر مباشرة.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container sf-faq">
+    <div>
+      <p class="eyebrow">الأسئلة الشائعة</p>
+      <h2>إجابات سريعة</h2>
+      <p class="lead">أسئلة يحددها نشاط المتجر، بإجابات لا تتضمن وعودًا لم يذكرها صاحبه.</p>
+    </div>
+    <div>
+      <details open><summary>كيف أطلب من المتجر؟</summary><p>اختر المنتج وأضفه للسلة، ثم أكمل بيانات الاستلام ليصل طلبك لصاحب المتجر.</p></details>
+      <details><summary>هل المنتجات المعروضة متوفرة؟</summary><p>المنتجات والأسعار المعروضة حاليًا أمثلة، وسيستبدلها صاحب المتجر بمنتجاته الفعلية.</p></details>
+      <details><summary>متى يتم الدفع؟</summary><p>إن فعّل صاحب المتجر بوابة الدفع ستجد زر الدفع بعد تأكيد الطلب، وإلا سيتواصل معك لتأكيده.</p></details>
+      <details><summary>كيف أتابع طلبي؟</summary><p>يتواصل معك المتجر عبر بيانات التواصل التي أدخلتها.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="sf-cta">
+      <div><h2>كن أول من يعرف بالجديد</h2><p>اترك وسيلة تواصلك ليصلك جديد المتجر.</p></div>
+      <form data-subscribe novalidate>
+        <input type="text" name="contact" placeholder="رقم الجوال أو البريد" aria-label="رقم الجوال أو البريد" required>
+        <button class="btn btn-primary" type="submit">اشترك</button>
+        <p data-form-note role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="sf-foot">
+  <div class="container">
+    <div>
+      <a class="sf-logo" href="#top" aria-label="لمسة">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="var(--accent)"/><path d="M13 33c0-7 6-12 11-12s11 5 11 12v2H13v-2Z" fill="var(--accent-ink)"/><path d="M20 20c2-5 6-8 10-8" stroke="var(--accent-ink)" stroke-width="3" stroke-linecap="round" fill="none"/></svg>
+        <span>لمسة</span>
+      </a>
+      <p>مختارات راقية من العطور والعناية والإكسسوارات والأزياء.</p>
+    </div>
+    <nav aria-label="المتجر"><b>المتجر</b><a href="#cats">الأقسام</a><a href="#products">المنتجات</a><a href="#story">المميز</a></nav>
+    <nav aria-label="المساعدة"><b>المساعدة</b><a href="#faq">الأسئلة الشائعة</a><a href="#top">كيف تطلب</a></nav>
+    <div><b>تواصل</b><span>بيانات التواصل يضيفها صاحب المتجر</span></div>
+  </div>
+  <p class="sf-copy">© لمسة</p>
+</footer>
+
+<aside class="sf-drawer" data-cart hidden aria-label="سلة التسوق">
+  <header>
+    <h2>سلة التسوق</h2>
+    <button type="button" data-cart-close aria-label="إغلاق"><i data-icon="x" aria-hidden="true"></i></button>
+  </header>
+  <div class="sf-lines" data-cart-lines></div>
+  <div class="sf-empty" data-cart-empty>
+    <b>سلتك فارغة</b>
+    <span>أضف منتجًا لتبدأ طلبك</span>
+    <button type="button" class="btn btn-ghost" data-cart-shop>تسوّق الآن</button>
+  </div>
+  <footer>
+    <div class="total"><span>الإجمالي</span><strong data-cart-total>0 ر.س</strong></div>
+    <button type="button" class="btn btn-primary" data-checkout>إتمام الطلب</button>
+  </footer>
+</aside>
+<div class="sf-scrim" data-scrim hidden></div>
+
+<div class="sf-modal-scrim" data-modal-scrim hidden></div>
+<div class="sf-modal" data-modal hidden>
+  <div class="sf-modal-box" role="dialog" aria-modal="true" aria-label="تفاصيل المنتج">
+    <button type="button" class="sf-modal-x" data-modal-close aria-label="إغلاق"><i data-icon="x" aria-hidden="true"></i></button>
+    <div class="sf-detail-layout">
+      <div class="sf-detail-art"><img id="detail-photo" alt=""></div>
+      <div class="sf-detail-info">
+        <span class="cat" id="detail-cat"></span>
+        <h2 id="detail-name"></h2>
+        <p id="detail-desc"></p>
+        <div class="sf-detail-price"><strong id="detail-price"></strong><small>ر.س</small></div>
+        <div id="detail-options"></div>
+        <div class="sf-field"><label for="detail-qty">الكمية</label><div class="sf-qty" style="justify-content:flex-start"><button type="button" data-qty-minus aria-label="إنقاص الكمية">−</button><b data-qty>1</b><button type="button" data-qty-plus aria-label="زيادة الكمية">+</button></div></div>
+        <button type="button" class="btn btn-primary" id="detail-add">أضف للسلة</button>
+        <div class="sf-tabs" role="tablist">
+          <button type="button" class="on" data-tab-btn="desc">الوصف</button>
+          <button type="button" data-tab-btn="specs">المواصفات</button>
+          <button type="button" data-tab-btn="ship">الشحن والاسترجاع</button>
+        </div>
+        <div class="sf-tabpanel on" data-tab="desc"></div>
+        <div class="sf-tabpanel" data-tab="specs"><p>تُحدد المواصفات من صاحب المتجر.</p></div>
+        <div class="sf-tabpanel" data-tab="ship"><p>تفاصيل الشحن والاسترجاع يحددها صاحب المتجر.</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="sf-checkout" data-checkout hidden>
+  <div class="sf-checkout-box" role="dialog" aria-modal="true" aria-label="إتمام الطلب">
+    <header><h2>إتمام الطلب</h2><button type="button" class="sf-checkout-x" data-checkout-close aria-label="إغلاق"><i data-icon="x" aria-hidden="true"></i></button></header>
+    <div class="sf-checkout-body">
+      <div class="sf-progress"><span class="on" data-step-bar="1"></span><span data-step-bar="2"></span></div>
+      <form data-order-form novalidate>
+        <div data-step="1">
+          <div class="sf-field"><label for="o-name">الاسم الكامل</label><input id="o-name" name="name" required maxlength="60"><span class="err" data-err="name"></span></div>
+          <div class="sf-field"><label for="o-phone">رقم الجوال</label><input id="o-phone" name="phone" type="tel" required inputmode="tel" maxlength="20"><span class="err" data-err="phone"></span></div>
+          <div class="sf-field-row">
+            <div class="sf-field"><label for="o-city">المدينة</label><input id="o-city" name="city" required maxlength="40"><span class="err" data-err="city"></span></div>
+            <div class="sf-field"><label for="o-address">العنوان</label><input id="o-address" name="address" required maxlength="120"><span class="err" data-err="address"></span></div>
+          </div>
+          <button type="button" class="btn btn-primary" data-next>مراجعة الطلب</button>
+        </div>
+        <div data-step="2" hidden>
+          <div class="sf-review-list" data-review-list></div>
+          <div class="sf-total-row"><span>الإجمالي</span><strong data-checkout-total>0 ر.س</strong></div>
+          <button type="button" class="btn btn-ghost" data-back>رجوع</button>
+          <button type="submit" class="btn btn-primary" data-submit-order>تأكيد الطلب</button>
+        </div>
+      </form>
+      <div data-order-success hidden>
+        <i data-icon="circle-check" style="font-size:48px;color:var(--accent)" aria-hidden="true"></i>
+        <b>تم استلام طلبك بنجاح</b>
+        <p id="order-success-message">سيتواصل معك المتجر لتأكيد الطلب وترتيب الدفع.</p>
+        <button type="button" class="btn btn-ghost" data-checkout-close>متابعة التسوق</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="sf-addtoast" data-addtoast hidden><i data-icon="check" aria-hidden="true"></i><span>أُضيف إلى السلة</span> <button type="button" data-toast-cart>عرض السلة</button></div>
+<div class="sf-mobilecart" data-mobilecart hidden>
+  <span class="total" data-mobile-total>0 ر.س</span>
+  <button type="button" class="btn btn-primary" data-cart-open style="padding:.65rem 1.2rem">السلة</button>
+</div>
+
+<div data-admin-panel data-admin-kit data-orders-label="الطلبات" data-order-label="طلب" data-catalog-label="المنتجات" data-item-label="منتج" data-people-label="العملاء" data-person-label="عميل" hidden></div>
+
+<script src="scripts/store-data.js"></script>
+<script src="scripts/render.js"></script>
+<script src="scripts/cart.js"></script>
+<script src="scripts/filters-details.js"></script>
+<script src="scripts/checkout.js"></script>
+<script src="scripts/forms.js"></script>
+<script src="scripts/app.js"></script>
+</body>
+</html>
