@@ -40,7 +40,7 @@ function validateStep1(){
     let msg = '';
     if(!val) msg = 'هذا الحقل مطلوب';
     else if(key==='phone' && !/^[0-9+\- ]{7,20}$/.test(val)) msg = 'أدخل رقم جوال صحيح';
-    else if(val.length>input.maxLength) msg = 'النص أطول من المسموح';
+    else if(input.maxLength && val.length>input.maxLength) msg = 'النص أطول من المسموح';
     if(err) err.textContent = msg;
     if(msg) ok = false;
   });
@@ -78,12 +78,14 @@ form.addEventListener('submit',async e=>{
     const name = form.querySelector('#o-name').value.trim();
     const phone = form.querySelector('#o-phone').value.trim();
     const city = form.querySelector('#o-city').value.trim();
+    const district = form.querySelector('#o-district').value.trim();
     const address = form.querySelector('#o-address').value.trim();
+    const shippingNotes = form.querySelector('#o-notes').value.trim();
     const items = ST.cart.map(l=>({id:l.id,name:getProduct(l.id)?.name||'منتج',option:l.option,qty:l.qty,price:l.price}));
-    await Deployors.save("orders",{name,phone,city,address,items,total:ST.cartTotal()});
+    await Deployors.save("orders",{name,phone,city,district,address,shippingNotes,items,total:ST.cartTotal(),shippingStatus:"جديد"});
     form.hidden = true;
     success.hidden = false;
-    document.querySelector('#order-success-message').textContent = 'سيتواصل معك المتجر لتأكيد الطلب وترتيب الدفع.';
+    document.querySelector('#order-success-message').textContent = 'سيتواصل معك المتجر لتأكيد الطلب وترتيب الدفع والشحن.';
     try{
       const pay = await Deployors.payment();
       if(pay && pay.enabled){

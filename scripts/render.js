@@ -9,6 +9,7 @@ const marquee = document.querySelector('[data-marquee]');
 if(!grid) return;
 
 function productCard(p){
+  if(!p || p.price <= 0) return '';
   return `<article class="sf-card" data-product="${p.id}">
     <div class="sf-art"><img data-photo="${p.photo}" alt="${esc(p.name)}">${p.tag?`<span class="sf-tag">${esc(p.tag)}</span>`:''}<button type="button" class="sf-fav" aria-label="أضف للمفضلة" aria-pressed="${ST.favs.has(p.id)?'true':'false'}" data-fav="${p.id}"><i data-icon="heart" aria-hidden="true"></i></button></div>
     <div class="sf-info">
@@ -20,7 +21,7 @@ function productCard(p){
   </article>`;
 }
 function filteredProducts(){
-  let list = ST.products.slice();
+  let list = ST.products.filter(p=>p.price>0).slice();
   if(ST.state.category!=="all") list = list.filter(p=>p.category===ST.state.category);
   const q = ST.state.search.trim().toLowerCase();
   if(q) list = list.filter(p=>p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)||p.category.toLowerCase().includes(q));
@@ -31,7 +32,7 @@ function filteredProducts(){
 function renderGrid(){
   const list = filteredProducts();
   grid.innerHTML = list.map(productCard).join('');
-  results.textContent = list.length ? `عرض ${list.length} من ${ST.products.length} منتجًا` : "";
+  results.textContent = list.length ? `عرض ${list.length} من ${ST.products.filter(p=>p.price>0).length} منتجًا` : "";
   empty.hidden = list.length>0;
 }
 function renderFilters(){

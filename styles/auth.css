@@ -17,6 +17,10 @@
 .sf-auth-error{color:#C23B3B}
 .sf-auth-success{color:var(--accent)}
 .sf-auth .orders-list{display:grid;gap:.6rem;margin-block:1rem}
-.sf-auth .order-item{border:1px solid var(--line);border-radius:12px;padding:.7rem;font-size:.88rem;display:flex;justify-content:space-between;gap:.5rem}
+.sf-auth .order-item{border:1px solid var(--line);border-radius:12px;padding:.7rem;font-size:.88rem;display:grid;gap:.2rem}
 .sf-auth .order-item small{color:var(--muted)}
+.sf-auth .order-item .order-head{display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.sf-auth .order-item .order-status{font-size:.75rem;padding:.2rem .7rem;border-radius:999px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);font-weight:700}
+.sf-auth .order-item .order-meta{display:grid;gap:.1rem;margin-top:.3rem}
+.sf-auth .order-item .order-meta span{font-size:.8rem;color:var(--muted)}
 @media(max-width:760px){.sf-account{padding:0;width:46px}.sf-account span{display:none}}

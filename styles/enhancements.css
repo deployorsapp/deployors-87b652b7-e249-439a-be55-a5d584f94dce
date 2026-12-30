@@ -48,8 +48,8 @@ header.site{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);backgrou
 .sf-progress span.on{background:var(--accent)}
 .sf-field{display:grid;gap:.45rem;margin-bottom:1rem}
 .sf-field label{font-size:.88rem;font-weight:600}
-.sf-field input,.sf-field textarea{width:100%;padding:.8rem 1rem;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;outline:0}
-.sf-field input:focus,.sf-field textarea:focus{border-color:var(--accent)}
+.sf-field input,.sf-field textarea,.sf-field select{width:100%;padding:.8rem 1rem;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;outline:0}
+.sf-field input:focus,.sf-field textarea:focus,.sf-field select:focus{border-color:var(--accent)}
 .sf-field .err{color:#C23B3B;font-size:.8rem;min-height:1.2em}
 .sf-field-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .sf-review-list{display:grid;gap:.8rem;margin-bottom:1.5rem}
@@ -75,3 +75,9 @@ header.site{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);backgrou
   .sf-field-row{grid-template-columns:1fr}
   .sf-steps .sf-step-icon{margin-bottom:.4rem}
 }
+.sf-policies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+.sf-policy-card{padding:1.5rem;border-radius:var(--radius);border:1px solid var(--line);background:var(--bg);display:flex;flex-direction:column;gap:.7rem}
+.sf-policy-card .policy-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);font-size:22px}
+.sf-policy-card h3{margin:0;font-size:1.15rem}
+.sf-policy-card p{color:var(--muted);font-size:.9rem;margin:0}
+@media(max-width:760px){.sf-policies{grid-template-columns:1fr}}

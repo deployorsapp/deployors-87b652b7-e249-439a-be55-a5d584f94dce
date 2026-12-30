@@ -244,14 +244,31 @@ async function loadOrders(){
     list.forEach(rec=>{
       const item = document.createElement('div');
       item.className = 'order-item';
-      const info = document.createElement('span');
-      const status = rec.status || 'جديد';
-      const date = rec.createdAt ? new Date(rec.createdAt).toLocaleDateString('ar-EG') : '';
-      info.textContent = `طلب ${rec.id || ''} — ${date} — ${status}`;
-      const total = document.createElement('strong');
-      total.textContent = rec.data && rec.data.total != null ? formatPrice(rec.data.total) : '';
-      item.appendChild(info);
-      item.appendChild(total);
+      
+      const head = document.createElement('div');
+      head.className = 'order-head';
+      const orderNumber = document.createElement('span');
+      orderNumber.textContent = `طلب ${rec.id || ''}`;
+      const status = document.createElement('span');
+      status.className = 'order-status';
+      status.textContent = (rec.data && rec.data.shippingStatus) || rec.status || 'جديد';
+      head.appendChild(orderNumber);
+      head.appendChild(status);
+      item.appendChild(head);
+      
+      const meta = document.createElement('div');
+      meta.className = 'order-meta';
+      const date = document.createElement('span');
+      date.textContent = rec.createdAt ? new Date(rec.createdAt).toLocaleDateString('ar-EG') : '';
+      meta.appendChild(date);
+      const city = document.createElement('span');
+      city.textContent = rec.data && rec.data.city ? `المدينة: ${rec.data.city}` : '';
+      meta.appendChild(city);
+      const total = document.createElement('span');
+      total.textContent = rec.data && rec.data.total != null ? `الإجمالي: ${formatPrice(rec.data.total)}` : '';
+      meta.appendChild(total);
+      item.appendChild(meta);
+      
       box.appendChild(item);
     });
   }catch(err){

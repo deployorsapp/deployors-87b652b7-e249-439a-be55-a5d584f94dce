@@ -20,3 +20,36 @@ function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").repl
 function getProduct(id){return STORE.products.find(p=>p.id==id);}
 function formatPrice(n){return n.toLocaleString("ar-EG",{maximumFractionDigits:0})+" "+STORE.currency;}
 STORE.cartTotal = function(){return STORE.cart.reduce((sum,l)=>sum+(l.price*l.qty),0);};
+
+async function loadCatalog(){
+  try{
+    const items = await Deployors.feed("catalog_products");
+    if(items && items.length){
+      const real = items.map((item,index)=>{
+        const data = item.data || {};
+        if(data.name && data.price && data.price > 0){
+          return {
+            id: index + 1000,
+            name: data.name,
+            category: data.category || "منتجات",
+            desc: data.description || "منتج من متجر لمسة",
+            price: typeof data.price === "number" ? data.price : parseFloat(data.price) || 0,
+            tag: "",
+            photo: "gift-boxes",
+            opts: [{label:"الخيار",values:["أساسي"]}]
+          };
+        }
+        return null;
+      }).filter(Boolean);
+      if(real.length){
+        STORE.products = real;
+        STORE.categories = [...new Set(real.map(p=>p.category))];
+      }
+    }
+  }catch(e){}
+  if(STORE.renderGrid) STORE.renderGrid();
+  if(STORE.renderFilters) STORE.renderFilters();
+  if(STORE.renderMarquee) STORE.renderMarquee();
+}
+STORE.loadCatalog = loadCatalog;
+loadCatalog();
