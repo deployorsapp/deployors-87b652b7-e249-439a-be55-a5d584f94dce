@@ -1,6 +1,5 @@
 
 document.documentElement.classList.add('js');
-document.documentElement.classList.add('reveal');
 try{
   const observer = new IntersectionObserver((entries)=>{
     entries.forEach(entry=>{ if(entry.isIntersecting){ entry.target.classList.add('in'); observer.unobserve(entry.target); } });

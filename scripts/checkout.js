@@ -8,7 +8,6 @@ const step2 = form.querySelector('[data-step="2"]');
 const success = document.querySelector('[data-order-success]');
 const scrim = document.querySelector('[data-modal-scrim]');
 if(!checkoutBox) return;
-let paymentEnabled = false, paymentLabel = '';
 
 function openCheckout(){
   if(ST.cart.length===0){ return; }
@@ -88,13 +87,11 @@ form.addEventListener('submit',async e=>{
     try{
       const pay = await Deployors.payment();
       if(pay && pay.enabled){
-        paymentEnabled = true;
-        paymentLabel = pay.label || 'الدفع الآن';
         const payBtn = document.createElement('button');
         payBtn.type = 'button';
         payBtn.className = 'btn btn-primary';
         payBtn.style.marginTop = '1rem';
-        payBtn.textContent = paymentLabel;
+        payBtn.textContent = pay.label || 'الدفع الآن';
         payBtn.addEventListener('click',()=>{ try{ Deployors.pay(); }catch(err){ console.error(err); } });
         const note = document.createElement('p');
         note.style.fontSize = '.85rem';

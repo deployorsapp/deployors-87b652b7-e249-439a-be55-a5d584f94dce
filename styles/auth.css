@@ -1,0 +1,22 @@
+
+.sf-account{width:auto;display:inline-flex;align-items:center;gap:.45rem;padding:0 1rem;border-radius:999px}
+.sf-account i{font-size:18px}
+.sf-account span{font-size:.85rem;font-weight:600;white-space:nowrap}
+.sf-auth{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:1rem;background:color-mix(in srgb,var(--text) 55%,transparent);backdrop-filter:blur(4px)}
+.sf-auth[hidden]{display:none}
+.sf-auth-box{position:relative;width:min(100%,480px);max-height:92vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:calc(var(--radius)*1.4);box-shadow:var(--shadow);padding:clamp(1.4rem,4vw,2rem)}
+.sf-auth-x{position:absolute;inset-block-start:1rem;inset-inline-end:1rem;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:inherit;cursor:pointer;display:grid;place-items:center}
+.sf-auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:.35rem;background:var(--surface);padding:.3rem;border-radius:999px;margin-bottom:1.5rem}
+.sf-auth-tabs button{border:0;padding:.7rem;border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-weight:700;cursor:pointer;transition:background .2s,color .2s}
+.sf-auth-tabs button.on{background:var(--bg);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.sf-auth h3{font-size:1.5rem;margin-bottom:.3rem}
+.sf-auth .auth-sub{color:var(--muted);margin-bottom:1.2rem;font-size:.92rem}
+.sf-auth .btn{width:100%;justify-content:center}
+.sf-auth .link-btn{background:none;border:0;color:var(--accent);cursor:pointer;font:inherit;font-weight:600;padding:.3rem 0;margin-top:.5rem}
+.sf-auth-note{min-height:1.5em;font-size:.88rem;margin-top:.5rem}
+.sf-auth-error{color:#C23B3B}
+.sf-auth-success{color:var(--accent)}
+.sf-auth .orders-list{display:grid;gap:.6rem;margin-block:1rem}
+.sf-auth .order-item{border:1px solid var(--line);border-radius:12px;padding:.7rem;font-size:.88rem;display:flex;justify-content:space-between;gap:.5rem}
+.sf-auth .order-item small{color:var(--muted)}
+@media(max-width:760px){.sf-account{padding:0;width:46px}.sf-account span{display:none}}

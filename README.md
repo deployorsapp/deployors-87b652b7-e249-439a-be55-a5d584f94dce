@@ -16,6 +16,7 @@
 - `styles/base.css`
 - `styles/style-3.css`
 - `styles/enhancements.css`
+- `styles/auth.css`
 - `styles/deployors-media.css`
 
 ## ملفات التفاعل
@@ -25,6 +26,7 @@
 - `scripts/cart.js`
 - `scripts/filters-details.js`
 - `scripts/checkout.js`
+- `scripts/auth.js`
 - `scripts/forms.js`
 - `scripts/app.js`
 - `scripts/deployors-media.js`

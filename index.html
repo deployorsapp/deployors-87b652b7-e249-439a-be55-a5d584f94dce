@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="styles/base.css">
 <link rel="stylesheet" href="styles/style-3.css">
 <link rel="stylesheet" href="styles/enhancements.css">
+<link rel="stylesheet" href="styles/auth.css">
 </head>
 <body>
 <header class="site sf-head">
@@ -28,6 +29,10 @@
       <i data-icon="search" aria-hidden="true"></i>
       <input type="search" data-shop-search placeholder="ابحث عن منتج" aria-label="ابحث عن منتج">
     </label>
+    <button type="button" class="sf-cartbtn sf-account" data-auth-open aria-label="حسابك">
+      <i data-icon="user" aria-hidden="true"></i>
+      <span data-auth-label>دخول</span>
+    </button>
     <button type="button" class="sf-cartbtn" data-theme-toggle aria-label="تبديل الوضع الداكن والفاتح">
       <i data-icon="moon" aria-hidden="true"></i>
     </button>
@@ -336,6 +341,60 @@
   </div>
 </div>
 
+<div class="sf-auth" data-auth hidden>
+  <div class="sf-auth-box" role="dialog" aria-modal="true" aria-label="حسابك">
+    <button type="button" class="sf-auth-x" data-auth-close aria-label="إغلاق"><i data-icon="x" aria-hidden="true"></i></button>
+    <div data-auth-guest>
+      <h3>أهلًا بك في لمسة</h3>
+      <p class="auth-sub">سجّل دخولك لمتابعة طلباتك أو أنشئ حسابًا جديدًا.</p>
+      <div class="sf-auth-tabs">
+        <button type="button" class="on" data-auth-tab="login">تسجيل الدخول</button>
+        <button type="button" data-auth-tab="register">إنشاء حساب</button>
+      </div>
+      <form data-login-form novalidate>
+        <div class="sf-field"><label for="auth-login-email">البريد الإلكتروني</label><input id="auth-login-email" type="email" name="email" required><span class="err" data-err="login-email"></span></div>
+        <div class="sf-field"><label for="auth-login-pass">كلمة المرور</label><input id="auth-login-pass" type="password" name="password" required minlength="8"><span class="err" data-err="login-password"></span></div>
+        <button type="submit" class="btn btn-primary">تسجيل الدخول</button>
+        <button type="button" class="link-btn" data-forgot-open>نسيت كلمة المرور؟</button>
+        <p class="sf-auth-note" data-login-note role="status"></p>
+      </form>
+      <form data-register-form hidden novalidate>
+        <div class="sf-field"><label for="auth-reg-email">البريد الإلكتروني</label><input id="auth-reg-email" type="email" name="email" required><span class="err" data-err="reg-email"></span></div>
+        <div class="sf-field"><label for="auth-reg-pass">كلمة المرور</label><input id="auth-reg-pass" type="password" name="password" required minlength="8"><span class="err" data-err="reg-password"></span></div>
+        <button type="submit" class="btn btn-primary">إنشاء الحساب</button>
+        <p class="sf-auth-note" data-register-note role="status"></p>
+      </form>
+      <div data-verify-step hidden>
+        <p class="auth-sub">أرسلنا رمز تحقق من 6 أرقام إلى <b data-verify-email></b></p>
+        <div class="sf-field"><label for="auth-code">رمز التحقق</label><input id="auth-code" inputmode="numeric" maxlength="6"><span class="err" data-err="code"></span></div>
+        <button type="button" class="btn btn-primary" data-verify-submit>تأكيد</button>
+        <button type="button" class="link-btn" data-resend-code>إعادة إرسال الرمز</button>
+        <p class="sf-auth-note" data-verify-note role="status"></p>
+      </div>
+      <div data-reset-step hidden>
+        <h3>استعادة كلمة المرور</h3>
+        <p class="auth-sub">أدخل بريدك ليصلك رمز إعادة التعيين.</p>
+        <div class="sf-field"><label for="reset-email">البريد الإلكتروني</label><input id="reset-email" type="email" name="email" required></div>
+        <button type="button" class="btn btn-primary" data-send-reset>إرسال الرمز</button>
+        <div data-reset-after hidden>
+          <div class="sf-field"><label for="reset-code">رمز التحقق</label><input id="reset-code" inputmode="numeric" maxlength="6"></div>
+          <div class="sf-field"><label for="reset-pass">كلمة المرور الجديدة</label><input id="reset-pass" type="password" minlength="8"></div>
+          <button type="button" class="btn btn-primary" data-reset-submit>تعيين كلمة المرور</button>
+        </div>
+        <p class="sf-auth-note" data-reset-note role="status"></p>
+      </div>
+    </div>
+    <div data-auth-user hidden>
+      <h3>حسابك</h3>
+      <p class="auth-sub">أنت الآن مسجّل دخول</p>
+      <div class="sf-field"><label>البريد المسجّل</label><div class="auth-email-box" data-auth-email></div></div>
+      <button type="button" class="btn btn-ghost" data-my-orders>عرض طلباتي</button>
+      <div class="orders-list" data-auth-orders></div>
+      <button type="button" class="btn btn-primary" data-sign-out>تسجيل الخروج</button>
+    </div>
+  </div>
+</div>
+
 <div class="sf-addtoast" data-addtoast hidden><i data-icon="check" aria-hidden="true"></i><span>أُضيف إلى السلة</span> <button type="button" data-toast-cart>عرض السلة</button></div>
 <div class="sf-mobilecart" data-mobilecart hidden>
   <span class="total" data-mobile-total>0 ر.س</span>
@@ -345,11 +404,19 @@
 <div data-admin-panel data-admin-kit data-orders-label="الطلبات" data-order-label="طلب" data-catalog-label="المنتجات" data-item-label="منتج" data-people-label="العملاء" data-person-label="عميل" hidden></div>
 
 <script src="scripts/store-data.js"></script>
+
 <script src="scripts/render.js"></script>
+
 <script src="scripts/cart.js"></script>
+
 <script src="scripts/filters-details.js"></script>
+
 <script src="scripts/checkout.js"></script>
+
+<script src="scripts/auth.js"></script>
+
 <script src="scripts/forms.js"></script>
+
 <script src="scripts/app.js"></script>
 </body>
 </html>

@@ -15,7 +15,6 @@ if(!drawer) return;
 function findLine(productId,option){
   return ST.cart.find(l=>l.id===productId && l.option===option);
 }
-function saveCart(){/* in-memory only */}
 function renderCart(){
   count.textContent = ST.cart.reduce((n,l)=>n+l.qty,0);
   const sum = ST.cartTotal();
@@ -37,7 +36,6 @@ function renderCart(){
       <button type="button" class="sf-cart-remove" data-cart-remove aria-label="حذف المنتج"><i data-icon="trash-2" aria-hidden="true"></i></button>
     </div>`;
   }).join('');
-  saveCart();
 }
 ST.renderCart = renderCart;
 function openCart(){
